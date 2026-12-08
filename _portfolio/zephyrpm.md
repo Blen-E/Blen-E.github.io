@@ -22,4 +22,4 @@ This research investigates how Zephyr RTOS power-management strategies can reduc
 
 ![OreSat Protocard](/images/psas/protocard.png)
 
-![OreSat Protocard](/images/psas/testing.png)
+![OreSat Protocard](/images/psas/testing.jpeg)
