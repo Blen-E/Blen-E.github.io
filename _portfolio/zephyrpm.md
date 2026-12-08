@@ -20,6 +20,12 @@ This research investigates how Zephyr RTOS power-management strategies can reduc
 - Developing and testing low-power embedded applications that enter sleep states, wake on timers, and measure the energy costs associated with power-state transitions.
 - Developing this research into an Honors Thesis and future technical publications, including conference and research work.
 
+### OreSat Protocard and Debug Board
 ![OreSat Protocard](/images/psas/protocard.png)
+![OreSat Protocard](/images/psas/board.jpeg)
+![OreSat Debug Board](/images/psas/debug.jpeg)
 
-![OreSat Protocard](/images/psas/testing.jpeg)
+### Hardware testing with Joulescope 
+![Hardware Testing](/images/psas/testing.jpeg)
+
+
