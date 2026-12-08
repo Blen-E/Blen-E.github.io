@@ -21,3 +21,5 @@ This research investigates how Zephyr RTOS power-management strategies can reduc
 - Developing this research into an Honors Thesis and future technical publications, including conference and research work.
 
 ![OreSat Protocard](/images/psas/protocard.png)
+
+![OreSat Protocard](/images/psas/testing.png)
